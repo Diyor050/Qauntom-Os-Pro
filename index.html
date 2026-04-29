@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quantum OS Pro | Ultimate Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+</head>
+
+<body>
+  <div class="orb-1"></div>
+  <div class="orb-2"></div>
+
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div class="brand">
+        <div class="hex-logo">Q</div>
+        <span>QUANTUM<br><small>V3.0 PREVIEW</small></span>
+      </div>
+
+      <div class="nav-group">
+        <p class="nav-label">Main Menu</p>
+        <div class="nav-item active"><i class="fas fa-th-large"></i> Dashboard</div>
+        <div class="nav-item"><i class="fas fa-code-branch"></i> Repositories</div>
+        <div class="nav-item"><i class="fas fa-brain"></i> Neural Link</div>
+        <div class="nav-item" id="settingsTrigger"><i class="fas fa-sliders-h"></i> Customization</div>
+      </div>
+
+      <div class="music-player">
+        <div class="track-info">
+          <marquee>Lo-Fi Hip Hop - Coding Beats 2026</marquee>
+        </div>
+        <div class="visualizer-mini" id="miniVis"></div>
+        <div class="player-controls">
+          <i class="fas fa-step-backward"></i>
+          <i class="fas fa-play-circle"></i>
+          <i class="fas fa-step-forward"></i>
+        </div>
+      </div>
+    </aside>
+
+    <main class="surface">
+      <header class="top-nav">
+        <div class="status-indicators">
+          <span class="badge"><i class="fas fa-wifi"></i> Online</span>
+          <span class="badge"><i class="fas fa-microchip"></i> 1.2ms Latency</span>
+        </div>
+        <div class="user-profile">
+          <span id="real-clock">00:00:00</span>
+          <img src="https://ui-avatars.com/api/?name=Diyor+Tursunov&background=00d2ff&color=fff" alt="Avatar">
+        </div>
+      </header>
+
+      <div class="content-grid">
+        <section class="card terminal">
+          <div class="card-header">
+            <span><i class="fas fa-terminal"></i> System Terminal</span>
+            <div class="window-dots"><span></span><span></span><span></span></div>
+          </div>
+          <div class="terminal-body" id="terminalOutput">
+            <div class="line">Ready for input... Type 'help' for commands.</div>
+          </div>
+          <div class="terminal-input">
+            <span>></span>
+            <input type="text" id="terminalInput" autofocus>
+          </div>
+        </section>
+
+        <section class="card matrix">
+          <h3><i class="fas fa-layer-group"></i> Project Matrix</h3>
+          <div class="matrix-grid">
+            <div class="matrix-item">
+              <p>E-Commerce</p>
+              <div class="progress-bar">
+                <div class="fill" style="width: 85%"></div>
+              </div>
+            </div>
+            <div class="matrix-item">
+              <p>Crypto Wallet</p>
+              <div class="progress-bar">
+                <div class="fill" style="width: 40%"></div>
+              </div>
+            </div>
+            <div class="matrix-item">
+              <p>AI Chatbot</p>
+              <div class="progress-bar">
+                <div class="fill" style="width: 65%"></div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="card monitor">
+          <h3><i class="fas fa-broadcast-tower"></i> Live Feed</h3>
+          <canvas id="liveChart"></canvas>
+        </section>
+      </div>
+    </main>
+  </div>
+
+  <div class="modal-overlay" id="modalSettings">
+    <div class="modal-card">
+      <h3>System Settings</h3>
+      <div class="setting-row">
+        <label>Primary Theme Color</label>
+        <input type="color" id="colorPicker" value="#00d2ff">
+      </div>
+      <button class="close-btn" id="closeSettings">Apply Changes</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
